@@ -11,10 +11,11 @@ Laser Projector Wavelength Selection Tool: a single-page interactive CIE 1931 to
 - After editing `catalog.json` or `configs.json`, run `node build-data.mjs` to update the embedded fallbacks.
 
 ## Docs (read as needed)
-- [Status & next steps](.claude/memory/status.md): current state, setup to-dos, feature ideas
+- [Status & next steps](.claude/memory/status.md): current state, what's next, feature ideas
 - [Decisions](.claude/memory/decisions.md): what we chose and why
 - [Architecture](.claude/memory/architecture.md): files, how the page works, storage keys
 - [Gotchas](.claude/memory/gotchas.md): local server, charset, Node, line endings
 - [Research](.claude/memory/research.md): dichroic parts, show software / ILDA / DACs, beam color science
 - [README.md](README.md): user-facing description and deploying with your own JSON
+- [LICENSE](LICENSE): MIT (2026-12-03)
 - [dichroic-filter-research.md](dichroic-filter-research.md): full dichroic vendor research
