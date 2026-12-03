@@ -82,3 +82,8 @@ on-axis chromaticity — only the radiant watts needed, and hence which line is 
 ## Origin
 
 Grew out of the original matplotlib scripts `d65_mixer.py` / `d65_mixer2.py`.
+
+## License
+
+[MIT](LICENSE) © 2025-2026 Kevin Criqui. Free to use, modify and share, including
+commercially; keep the copyright notice with any copy of `d65_mixer.html` or the repo.
