@@ -2,4 +2,4 @@
 .claude/settings.local.json
 
 # Project memory lives in the private kcriqui/claude-memory repo (this repo is public)
-.claude/memory/
+.claude/memory

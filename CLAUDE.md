@@ -5,7 +5,7 @@ Laser Projector Wavelength Selection Tool: a single-page interactive CIE 1931 to
 ## Rules
 - At the start of a session, read `.claude/memory/status.md`.
 - Memory for this project lives in `.claude/memory/` (in the project folder, not the per-computer private folder). Save new memories there.
-- This repo is public: never commit `.claude/memory/` or anything private (it's gitignored; keep it that way).
+- This repo is public: `.claude/memory` is a gitignored symlink to the private repo `~/dev/claude-memory/d65_mixer`. Never commit it or anything private here; after updating notes, commit and push claude-memory. If the link is missing, see claude-memory's README.
 - Iterate locally; push to GitHub (which redeploys Pages) only for major milestones or when Kevin asks. Don't republish the old Claude artifact.
 - Test in the browser over `python3 -m http.server`, not `file://`.
 - After editing `catalog.json` or `configs.json`, run `node build-data.mjs` to update the embedded fallbacks.
